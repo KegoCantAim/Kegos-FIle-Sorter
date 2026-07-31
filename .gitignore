@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Distribution / packaging
+*.egg
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Settings & user data (don't commit personal stuff!)
+settings.json
+*.log
+
+# Credentials / secrets — never commit these!
+.env
+*.pem
+*.key
+secrets.json
+
+# Test / temp files
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
